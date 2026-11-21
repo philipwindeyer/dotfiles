@@ -6,6 +6,7 @@ brave-browser
 canva
 capcut
 caskhub
+cyberduck
 crystalfetch
 devin-desktop
 docker
