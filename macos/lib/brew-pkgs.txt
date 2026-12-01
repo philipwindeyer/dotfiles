@@ -13,7 +13,6 @@ libyaml
 mole
 mysql
 postgresql@18
-tailscale
 telnet
 thefuck
 tldr
