@@ -13,6 +13,7 @@ docker
 gimp
 github-copilot-app
 google-drive
+iloader
 insomnia
 kap
 kde-connect
